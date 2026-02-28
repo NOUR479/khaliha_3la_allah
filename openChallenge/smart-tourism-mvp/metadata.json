@@ -1,0 +1,7 @@
+{
+  "name": "Smart Tourism MVP",
+  "description": "AI Immersive Smart Tourism Platform MVP with Smart Planner, Live Narrator, and AR placeholder.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
